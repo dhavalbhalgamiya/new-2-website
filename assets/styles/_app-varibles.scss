@@ -1,0 +1,199 @@
+$app-font : 'Open Sans', sans-serif;
+$app-font-pooin : 'Poppins', sans-serif;
+$app-font-calibri : 'Calibri', sans-serif;
+
+$theme-base-color: #F58634;
+$theme-base-color-exLight: rgba(245, 130, 32, 0.05);
+$app-skyBlue-color: #0095DA;
+$app-skyBlue-color-exLight: rgba(0, 149, 218, 0.06);
+$app-skyBlue-color-exLight: rgba(0, 149, 218, 0.06);
+$app-gray-color-exLight : #F2F4F6;
+$app-gray: #6D757A;
+$app-dark: #231F20;
+$app-text-black: #373435;
+
+
+/*placeholders*/
+%display-flex {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+}
+%display-inline-flex {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-inline-flexbox;
+  display: -webkit-inline-flex;
+  display: inline-flex;
+}
+
+%flex-vh-center {
+  -webkit-box-align: center !important;
+    -webkit-align-items: center !important;
+    -ms-flex-align: center !important;
+    align-items: center !important;
+    -webkit-box-pack: center !important;
+    -webkit-justify-content: center !important;
+    -ms-flex-pack: center !important;
+    justify-content: center !important;
+}
+
+%flex-dir-row {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+%flex-dir-col {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+%common-transition {
+  -webkit-transition: all 100ms ease-in-out;
+  -khtml-transition: all 100ms ease-in-out;
+  -moz-transition: all 100ms ease-in-out;
+  -ms-transition: all 100ms ease-in-out;
+  -o-transition: all 100ms ease-in-out;
+  transition: all 100ms ease-in-out;
+}
+
+%ver-align {
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -khtml-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  -o-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+%cust-app-icon {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/*css mixin*/
+@mixin flexbox() {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+}
+
+@mixin flex($flex-value, $width-value: null) {
+  -webkit-box-flex: $flex-value;
+  -moz-box-flex: $flex-value;
+  -webkit-flex: $flex-value;
+  -ms-flex: $flex-value;
+  flex: $flex-value;
+
+  @if ($width-value !=null) {
+    width: $width-value;
+  }
+}
+
+@mixin flex-align-items($val) {
+  -webkit-box-align: $val !important;
+    -webkit-align-items: $val !important;
+    -ms-flex-align: $val !important;
+    align-items: $val !important;
+}
+
+@mixin flex-justify-content($val) {
+  -webkit-box-pack: $val !important;
+    -webkit-justify-content: $val !important;
+    -ms-flex-pack: $val !important;
+    justify-content: $val !important;
+}
+
+@mixin BannerBackground($image-path, $image-type) {
+  background: url($image-path + "." + $image-type) no-repeat center center;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+@mixin WebTransation($anim-time, $anim-type) {
+  -webkit-transition: all $anim-time $anim-type;
+  -moz-transition: all $anim-time $anim-type;
+  -ms-transition: all $anim-time $anim-type;
+  -o-transition: all $anim-time $anim-type;
+  transition: all $anim-time $anim-type;
+}
+
+@mixin calc($property, $expression) {
+  #{$property}: -moz-calc(#{$expression});
+  #{$property}: -webkit-calc(#{$expression});
+  #{$property}: calc(#{$expression});
+}
+
+@mixin css3-prefix($property, $value) {
+  -webkit-#{$property}: #{$value};
+  -khtml-#{$property}: #{$value};
+  -moz-#{$property}: #{$value};
+  -ms-#{$property}: #{$value};
+  -o-#{$property}: #{$value};
+  #{$property}: #{$value};
+}
+
+@mixin keyframes($animation-name) {
+  @-webkit-keyframes #{$animation-name} {
+    @content;
+  }
+  @-moz-keyframes #{$animation-name} {
+    @content;
+  }  
+  @-ms-keyframes #{$animation-name} {
+    @content;
+  }
+  @-o-keyframes #{$animation-name} {
+    @content;
+  }  
+  @keyframes #{$animation-name} {
+    @content;
+  }
+}
+
+@mixin animation($str) {
+  -webkit-animation: #{$str};
+  -moz-animation: #{$str};
+  -ms-animation: #{$str};
+  -o-animation: #{$str};
+  animation: #{$str};      
+}
+
+@mixin offerCard($card-color){
+  border-left-color: $card-color;
+  .card-color{
+    color: $card-color;
+  }
+  .btn-box{
+    .submit-btn{
+      background-color: $card-color;
+      &:hover, &:focus{
+        box-shadow: 0px 4px 20px transparentize($card-color, 0.7);
+      }
+    }
+  }
+  .cust-chk-bullet-list{
+    li{
+      &:before{
+        background-color: transparentize($card-color, 0.8);
+      }
+      &:after{
+        border-color: transparent transparent $card-color $card-color;
+      }
+    }
+  }
+}

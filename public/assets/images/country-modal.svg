@@ -1,0 +1,63 @@
+<svg
+            width='51'
+            height='51'
+            viewBox='0 0 51 51'
+            fill='none'
+            xmlns='http://www.w3.org/2000/svg'
+          >
+            <circle cx='25.5' cy='25.5' r='25.5' fill='#F58220' />
+            <rect
+              x='16.3635'
+              y='14.637'
+              width='26.8705'
+              height='2.44277'
+              rx='1.22139'
+              transform='rotate(45 16.3635 14.637)'
+              fill='white'
+            />
+            <rect
+              x='16.3635'
+              y='14.637'
+              width='26.8705'
+              height='2.44277'
+              rx='1.22139'
+              transform='rotate(45 16.3635 14.637)'
+              fill='white'
+            />
+            <rect
+              x='16.3635'
+              y='14.637'
+              width='26.8705'
+              height='2.44277'
+              rx='1.22139'
+              transform='rotate(45 16.3635 14.637)'
+              fill='white'
+            />
+            <rect
+              x='14.6364'
+              y='33.6365'
+              width='26.8705'
+              height='2.44277'
+              rx='1.22139'
+              transform='rotate(-45 14.6364 33.6365)'
+              fill='white'
+            />
+            <rect
+              x='14.6364'
+              y='33.6365'
+              width='26.8705'
+              height='2.44277'
+              rx='1.22139'
+              transform='rotate(-45 14.6364 33.6365)'
+              fill='white'
+            />
+            <rect
+              x='14.6364'
+              y='33.6365'
+              width='26.8705'
+              height='2.44277'
+              rx='1.22139'
+              transform='rotate(-45 14.6364 33.6365)'
+              fill='white'
+            />
+          </svg>
